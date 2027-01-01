@@ -238,5 +238,5 @@ curl http://localhost:6333/health
 
 ## Lizenz
 
-Dieses Projekt steht unter der AGPLv3 Lizenz - siehe LICENSE-Datei für Details.
+Dieses Projekt steht unter der MIT-Lizenz - siehe LICENSE-Datei für Details.
 
